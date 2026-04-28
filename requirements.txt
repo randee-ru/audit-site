@@ -1,0 +1,7 @@
+beautifulsoup4
+httpx
+jinja2
+pandas
+playwright
+rich
+typer
